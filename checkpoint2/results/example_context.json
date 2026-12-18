@@ -1,0 +1,46 @@
+{
+  "status": "ok",
+  "candidate_context": {
+    "role": "менеджер проектов",
+    "skills": [
+      "jira"
+    ],
+    "companies": [
+      "альта лаб"
+    ],
+    "city": "",
+    "work_format": "",
+    "experience_years": null
+  },
+  "vacancies": [
+    {
+      "id": "V001",
+      "title": "Менеджер проектов",
+      "direction": "управление проектами",
+      "company": "Альта Лаб",
+      "city": "Санкт-Петербург",
+      "work_format": "гибрид",
+      "required_skills": [
+        "Jira",
+        "Scrum",
+        "планирование"
+      ],
+      "min_years": 2,
+      "description": "Координация команды разработки, управление сроками и рисками.",
+      "status": "open",
+      "source": "fixture://checkpoint2/data/vacancies.json#V001",
+      "matched_skills": [
+        "jira"
+      ],
+      "unconfirmed_skills": [
+        "scrum",
+        "планирование"
+      ],
+      "experience_evidence": "unknown",
+      "title_match": true,
+      "direction_match": false,
+      "score": 5.0
+    }
+  ],
+  "note": "Контекст для анализа, не заключение о пригодности соискателя."
+}
