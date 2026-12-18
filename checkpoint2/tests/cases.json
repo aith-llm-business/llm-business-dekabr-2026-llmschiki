@@ -1,0 +1,556 @@
+[
+  {
+    "id": "T01",
+    "category": "typical",
+    "query": {
+      "role": "менеджер проектов",
+      "skills": [
+        "Jira",
+        "Scrum",
+        "планирование"
+      ],
+      "experience_years": 2
+    },
+    "expected_ids": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005"
+    ],
+    "expected_status": "ok",
+    "rationale": "Все открытые позиции управления проектами; англоязычная должность тоже соответствует цели."
+  },
+  {
+    "id": "T02",
+    "category": "typical",
+    "query": {
+      "role": "бизнес-аналитик",
+      "skills": [
+        "BPMN",
+        "SQL",
+        "требования"
+      ],
+      "experience_years": 2
+    },
+    "expected_ids": [
+      "V006",
+      "V007",
+      "V009"
+    ],
+    "expected_status": "ok",
+    "rationale": "Три вакансии бизнес-анализа, включая младшую позицию."
+  },
+  {
+    "id": "T03",
+    "category": "typical",
+    "query": {
+      "role": "системный аналитик",
+      "skills": [
+        "REST API",
+        "SQL",
+        "UML"
+      ]
+    },
+    "expected_ids": [
+      "V008"
+    ],
+    "expected_status": "ok",
+    "rationale": "Единственная позиция системного анализа."
+  },
+  {
+    "id": "T04",
+    "category": "typical",
+    "query": {
+      "role": "аналитик данных",
+      "skills": [
+        "Python",
+        "SQL"
+      ],
+      "experience_years": 2
+    },
+    "expected_ids": [
+      "V010",
+      "V011",
+      "V012",
+      "V013"
+    ],
+    "expected_status": "ok",
+    "rationale": "Все вакансии аналитики данных; Data Analyst также семантически релевантен."
+  },
+  {
+    "id": "T05",
+    "category": "typical",
+    "query": {
+      "role": "Python-разработчик",
+      "skills": [
+        "Python",
+        "FastAPI",
+        "Docker"
+      ]
+    },
+    "expected_ids": [
+      "V014",
+      "V015",
+      "V016"
+    ],
+    "expected_status": "ok",
+    "rationale": "Backend Developer с Python и FastAPI — подходящая разработка на Python."
+  },
+  {
+    "id": "T06",
+    "category": "typical",
+    "query": {
+      "role": "Frontend-разработчик",
+      "skills": [
+        "React",
+        "CSS"
+      ]
+    },
+    "expected_ids": [
+      "V017"
+    ],
+    "expected_status": "ok",
+    "rationale": "Фронтенд на React."
+  },
+  {
+    "id": "T07",
+    "category": "typical",
+    "query": {
+      "role": "менеджер по продажам",
+      "skills": [
+        "CRM",
+        "B2B",
+        "переговоры"
+      ]
+    },
+    "expected_ids": [
+      "V022",
+      "V023"
+    ],
+    "expected_status": "ok",
+    "rationale": "Две вакансии B2B-продаж."
+  },
+  {
+    "id": "T08",
+    "category": "typical",
+    "query": {
+      "role": "рекрутер",
+      "skills": [
+        "ATS",
+        "интервью"
+      ]
+    },
+    "expected_ids": [
+      "V021"
+    ],
+    "expected_status": "ok",
+    "rationale": "Рекрутер с ведением воронки; HR-generalist не тот же профиль."
+  },
+  {
+    "id": "T09",
+    "category": "typical",
+    "query": {
+      "role": "UX/UI дизайнер",
+      "skills": [
+        "Figma",
+        "UX"
+      ]
+    },
+    "expected_ids": [
+      "V026"
+    ],
+    "expected_status": "ok",
+    "rationale": "Дизайн интерфейсов."
+  },
+  {
+    "id": "T10",
+    "category": "typical",
+    "query": {
+      "role": "финансовый аналитик",
+      "skills": [
+        "Excel",
+        "бюджетирование"
+      ]
+    },
+    "expected_ids": [
+      "V027"
+    ],
+    "expected_status": "ok",
+    "rationale": "Финансовая аналитика, не аналитика данных."
+  },
+  {
+    "id": "T11",
+    "category": "typical",
+    "query": {
+      "role": "DevOps Engineer",
+      "skills": [
+        "Linux",
+        "Docker"
+      ]
+    },
+    "expected_ids": [
+      "V028"
+    ],
+    "expected_status": "ok",
+    "rationale": "Инфраструктурная вакансия."
+  },
+  {
+    "id": "T12",
+    "category": "typical",
+    "query": {
+      "role": "технический писатель",
+      "skills": [
+        "Markdown",
+        "REST API"
+      ]
+    },
+    "expected_ids": [
+      "V030"
+    ],
+    "expected_status": "ok",
+    "rationale": "Техническая документация API."
+  },
+  {
+    "id": "C01",
+    "category": "complex",
+    "query": {
+      "role": "менеджер проектов",
+      "skills": [
+        "Jira"
+      ],
+      "companies": [
+        "Альта Лаб"
+      ]
+    },
+    "expected_ids": [
+      "V001"
+    ],
+    "expected_status": "ok",
+    "rationale": "Только открытая позиция выбранного работодателя; V029 закрыта."
+  },
+  {
+    "id": "C02",
+    "category": "complex",
+    "query": {
+      "role": "управление проектами",
+      "skills": [
+        "Jira",
+        "Agile"
+      ],
+      "work_format": "удалённо"
+    },
+    "expected_ids": [
+      "V002",
+      "V004"
+    ],
+    "expected_status": "ok",
+    "rationale": "Две удаленные позиции по направлению, разные языки названия."
+  },
+  {
+    "id": "C03",
+    "category": "complex",
+    "query": {
+      "role": "аналитика данных",
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "city": "Москва",
+      "work_format": "удаленно"
+    },
+    "expected_ids": [
+      "V011",
+      "V013"
+    ],
+    "expected_status": "ok",
+    "rationale": "Два удаленных московских аналитика."
+  },
+  {
+    "id": "C04",
+    "category": "complex",
+    "query": {
+      "skills": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ]
+    },
+    "expected_ids": [
+      "V017"
+    ],
+    "expected_status": "ok",
+    "rationale": "Роль не названа, три специфичных фронтенд-навыка."
+  },
+  {
+    "id": "C05",
+    "category": "complex",
+    "query": {
+      "skills": [
+        "Python",
+        "Pytest",
+        "Selenium"
+      ]
+    },
+    "expected_ids": [
+      "V019"
+    ],
+    "expected_status": "ok",
+    "rationale": "Связка Pytest/Selenium указывает на автоматизацию тестирования, а не любую работу с Python."
+  },
+  {
+    "id": "C06",
+    "category": "complex",
+    "query": {
+      "role": "управление продуктом",
+      "skills": [
+        "CustDev",
+        "Roadmap"
+      ]
+    },
+    "expected_ids": [
+      "V024",
+      "V025"
+    ],
+    "expected_status": "ok",
+    "rationale": "Две продуктовые позиции с русским и английским названием."
+  },
+  {
+    "id": "C07",
+    "category": "complex",
+    "query": {
+      "role": "Data Analyst",
+      "skills": [
+        "SQL",
+        "Python"
+      ],
+      "work_format": "удаленно"
+    },
+    "expected_ids": [
+      "V011",
+      "V013"
+    ],
+    "expected_status": "ok",
+    "rationale": "Две удаленные вакансии аналитики данных, включая русское название."
+  },
+  {
+    "id": "C08",
+    "category": "complex",
+    "query": {
+      "role": "бизнес-анализ",
+      "skills": [
+        "BPMN"
+      ],
+      "companies": [
+        "Альта Лаб",
+        "Люмен Софт"
+      ],
+      "city": "Санкт-Петербург"
+    },
+    "expected_ids": [
+      "V006",
+      "V009"
+    ],
+    "expected_status": "ok",
+    "rationale": "Две выбранные компании и город."
+  },
+  {
+    "id": "C09",
+    "category": "complex",
+    "query": {
+      "role": "аналитик данных",
+      "skills": [
+        "SQL"
+      ],
+      "experience_years": 0,
+      "city": "Санкт-Петербург"
+    },
+    "expected_ids": [
+      "V010",
+      "V012"
+    ],
+    "expected_status": "ok",
+    "rationale": "Обе вакансии по роли; нулевой подтвержденный опыт не делает старшую вакансию недоступной для анализа, но должен быть указан."
+  },
+  {
+    "id": "C10",
+    "category": "complex",
+    "query": {
+      "role": "тестирование",
+      "skills": [
+        "Python",
+        "Postman"
+      ],
+      "experience_years": 2
+    },
+    "expected_ids": [
+      "V018",
+      "V019"
+    ],
+    "expected_status": "ok",
+    "rationale": "Ручное и автоматизированное тестирование."
+  },
+  {
+    "id": "C11",
+    "category": "complex",
+    "query": {
+      "role": "HR-специалист",
+      "skills": [
+        "подбор персонала",
+        "адаптация"
+      ]
+    },
+    "expected_ids": [
+      "V020"
+    ],
+    "expected_status": "ok",
+    "rationale": "HR-generalist, не узкая роль рекрутера."
+  },
+  {
+    "id": "C12",
+    "category": "complex",
+    "query": {
+      "role": "продакт менеджер",
+      "skills": [
+        "CustDev",
+        "Roadmap"
+      ]
+    },
+    "expected_ids": [
+      "V024",
+      "V025"
+    ],
+    "expected_status": "ok",
+    "rationale": "Вариант написания без дефиса русской должности и английский синоним."
+  },
+  {
+    "id": "E01",
+    "category": "edge",
+    "query": {},
+    "expected_ids": [],
+    "expected_status": "needs_clarification",
+    "rationale": "Нет роли, направления или подтвержденных навыков."
+  },
+  {
+    "id": "E02",
+    "category": "edge",
+    "query": {
+      "companies": [
+        "Векторика"
+      ],
+      "city": "Москва"
+    },
+    "expected_ids": [],
+    "expected_status": "needs_clarification",
+    "rationale": "Одна компания и город без профессионального направления недостаточны."
+  },
+  {
+    "id": "E03",
+    "category": "edge",
+    "query": {
+      "role": "врач-кардиолог",
+      "skills": [
+        "ЭКГ"
+      ]
+    },
+    "expected_ids": [],
+    "expected_status": "no_matches",
+    "rationale": "В каталоге нет медицинских вакансий."
+  },
+  {
+    "id": "E04",
+    "category": "edge",
+    "query": {
+      "role": "менеджер проектов",
+      "companies": [
+        "Неизвестная компания"
+      ]
+    },
+    "expected_ids": [],
+    "expected_status": "no_matches",
+    "rationale": "Ни одна открытая вакансия не удовлетворяет явному фильтру компании."
+  },
+  {
+    "id": "E05",
+    "category": "edge",
+    "query": {
+      "role": "инженер QA",
+      "city": "Казань"
+    },
+    "expected_ids": [],
+    "expected_status": "no_matches",
+    "rationale": "QA в указанном городе отсутствует."
+  },
+  {
+    "id": "E06",
+    "category": "edge",
+    "query": {
+      "role": "бизнес-аналитик",
+      "companies": [
+        "Векторика"
+      ],
+      "work_format": "офис"
+    },
+    "expected_ids": [],
+    "expected_status": "no_matches",
+    "rationale": "Вакансия компании удаленная; жесткое условие формата не выполняется."
+  },
+  {
+    "id": "E07",
+    "category": "edge",
+    "query": {
+      "skills": [
+        "квантовая оптика"
+      ]
+    },
+    "expected_ids": [],
+    "expected_status": "no_matches",
+    "rationale": "Нет совпавших навыков в каталоге."
+  },
+  {
+    "id": "E08",
+    "category": "edge",
+    "query": {
+      "role": "  МЕНЕДЖЕР   ПРОЕКТОВ  ",
+      "skills": [
+        "JIRA",
+        "jira"
+      ],
+      "city": "САНКТ-ПЕТЕРБУРГ"
+    },
+    "expected_ids": [
+      "V001",
+      "V003"
+    ],
+    "expected_status": "ok",
+    "rationale": "Регистр, пробелы и дубли не меняют поиск; закрытая вакансия исключается."
+  },
+  {
+    "id": "E09",
+    "category": "edge",
+    "query": {
+      "role": "специалист по информационной безопасности"
+    },
+    "expected_ids": [
+      "V031"
+    ],
+    "expected_status": "ok",
+    "rationale": "Есть только роль, навыки и опыт неизвестны; вакансию можно передать на уточнение."
+  },
+  {
+    "id": "E10",
+    "category": "edge",
+    "query": {
+      "role": "рекрутер",
+      "skills": [
+        "интервью"
+      ],
+      "experience_years": null
+    },
+    "expected_ids": [
+      "V021"
+    ],
+    "expected_status": "ok",
+    "rationale": "Неизвестный опыт не равен нулю и не исключает позицию."
+  }
+]
