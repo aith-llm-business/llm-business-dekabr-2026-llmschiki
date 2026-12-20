@@ -9,11 +9,12 @@
     "macro_recall_at_k": 0.9265432098765433,
     "macro_recall_ceiling": 0.975925925925926,
     "hit_rate_at_k": 1,
-    "macro_precision_returned": 0.9753086419753086,
+    "macro_precision_returned": 0.9682539682539683,
     "negative_correct": 7,
     "status_correct": 34,
     "strict_success_count": 30,
     "strict_success_rate": 0.8823529411764706,
+    "expanded_cases": 1,
     "category_counts": {
       "typical": 12,
       "complex": 12,
@@ -381,18 +382,26 @@
       "actual_ids": [
         "V019",
         "V010",
-        "V011"
+        "V011",
+        "V013",
+        "V014",
+        "V015",
+        "V016"
       ],
       "expected_status": "ok",
       "actual_status": "ok",
       "recall_at_k": 1.0,
       "recall_ceiling": 1.0,
       "hit_at_k": 1,
-      "precision": 0.3333333333333333,
+      "precision": 0.14285714285714285,
       "missing_ids": [],
       "unexpected_ids": [
         "V010",
-        "V011"
+        "V011",
+        "V013",
+        "V014",
+        "V015",
+        "V016"
       ],
       "status_correct": true,
       "success": false

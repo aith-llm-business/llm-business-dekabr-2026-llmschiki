@@ -37,10 +37,11 @@ def evaluate(cases: list[dict], catalog: list[dict], k: int) -> dict:
         retrieved = set(actual)
         hit = len(expected & retrieved)
         status_correct = result["status"] == expected_status
-        # При числе эталонов > K максимально достижимо K релевантных результатов.
+        # Выдача — до K записей, расширенных полосой ничьих на границе среза:
+        # лишних ID быть не должно, а найденных релевантных — не меньше min(K, эталона).
         strict_success = (
             status_correct and len(actual) == len(retrieved)
-            and not retrieved - expected and hit == min(k, len(expected))
+            and not retrieved - expected and hit >= min(k, len(expected))
         )
         rows.append({
             "id": case_id, "category": case["category"],
@@ -77,6 +78,7 @@ def evaluate(cases: list[dict], catalog: list[dict], k: int) -> dict:
         "status_correct": sum(r["status_correct"] for r in rows),
         "strict_success_count": sum(r["success"] for r in rows),
         "strict_success_rate": avg(rows, "success"),
+        "expanded_cases": sum(len(r["actual_ids"]) > k for r in rows),
         "category_counts": dict(Counter(r["category"] for r in rows)),
     }
     return {"summary": summary, "cases": rows}
@@ -99,6 +101,7 @@ def markdown_report(report: dict) -> str:
         f"- Корректная обработка отрицательных/неполных запросов: {s['negative_correct']}/{s['negative_cases']}.",
         f"- Совпадение статуса: {s['status_correct']}/{s['total_cases']}.",
         f"- Строгий критерий успеха: {s['strict_success_count']}/{s['total_cases']} ({f(s['strict_success_rate'])}).",
+        f"- Выдача расширена полосой ничьих на границе K в случаях: {s['expanded_cases']}.",
         "", "## Результаты по каждому примеру", "",
         "| Кейс | Эталонные ID | Возвращенные ID (по рангу) | Ожид./факт. статус | Recall | Успех | Не найдено | Лишние |",
         "|---|---|---|---|---:|---|---|---|",
