@@ -1,0 +1,529 @@
+[
+  {
+    "id": "V001",
+    "title": "Менеджер проектов",
+    "direction": "управление проектами",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Jira",
+      "Scrum",
+      "планирование"
+    ],
+    "min_years": 2,
+    "description": "Координация команды разработки, управление сроками и рисками.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V001"
+  },
+  {
+    "id": "V002",
+    "title": "Менеджер проектов",
+    "direction": "управление проектами",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Jira",
+      "Kanban",
+      "бюджетирование"
+    ],
+    "min_years": 3,
+    "description": "Ведение нескольких IT-проектов, контроль бюджета и взаимодействие с клиентами.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V002"
+  },
+  {
+    "id": "V003",
+    "title": "Младший менеджер проектов",
+    "direction": "управление проектами",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "офис",
+    "required_skills": [
+      "Excel",
+      "планирование",
+      "коммуникации"
+    ],
+    "min_years": 0,
+    "description": "Поддержка руководителя проектов: статусы, встречи, отчеты.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V003"
+  },
+  {
+    "id": "V004",
+    "title": "Project Manager",
+    "direction": "управление проектами",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Agile",
+      "Jira",
+      "английский"
+    ],
+    "min_years": 2,
+    "description": "Управление распределенной продуктовой командой, международные проекты.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V004"
+  },
+  {
+    "id": "V005",
+    "title": "Менеджер проектов",
+    "direction": "управление проектами",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Scrum",
+      "риски",
+      "планирование"
+    ],
+    "min_years": 4,
+    "description": "Управление сложными проектами внедрения корпоративных систем.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V005"
+  },
+  {
+    "id": "V006",
+    "title": "Бизнес-аналитик",
+    "direction": "бизнес-анализ",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "BPMN",
+      "SQL",
+      "требования"
+    ],
+    "min_years": 2,
+    "description": "Моделирование процессов, интервью и описание требований.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V006"
+  },
+  {
+    "id": "V007",
+    "title": "Бизнес-аналитик",
+    "direction": "бизнес-анализ",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "BPMN",
+      "UML",
+      "требования"
+    ],
+    "min_years": 1,
+    "description": "Анализ процессов финансового продукта и постановка задач разработчикам.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V007"
+  },
+  {
+    "id": "V008",
+    "title": "Системный аналитик",
+    "direction": "системный анализ",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "гибрид",
+    "required_skills": [
+      "SQL",
+      "REST API",
+      "UML"
+    ],
+    "min_years": 2,
+    "description": "Проектирование интеграций и API, спецификации систем.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V008"
+  },
+  {
+    "id": "V009",
+    "title": "Младший бизнес-аналитик",
+    "direction": "бизнес-анализ",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "офис",
+    "required_skills": [
+      "Excel",
+      "BPMN",
+      "коммуникации"
+    ],
+    "min_years": 0,
+    "description": "Документирование требований под руководством наставника.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V009"
+  },
+  {
+    "id": "V010",
+    "title": "Аналитик данных",
+    "direction": "аналитика данных",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Power BI"
+    ],
+    "min_years": 2,
+    "description": "Анализ транзакций и построение дашбордов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V010"
+  },
+  {
+    "id": "V011",
+    "title": "Data Analyst",
+    "direction": "аналитика данных",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "min_years": 1,
+    "description": "Продуктовые метрики, проверка гипотез и отчетность.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V011"
+  },
+  {
+    "id": "V012",
+    "title": "Младший аналитик данных",
+    "direction": "аналитика данных",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "офис",
+    "required_skills": [
+      "SQL",
+      "Excel",
+      "статистика"
+    ],
+    "min_years": 0,
+    "description": "Подготовка отчетов и проверка качества данных.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V012"
+  },
+  {
+    "id": "V013",
+    "title": "Аналитик данных",
+    "direction": "аналитика данных",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "статистика"
+    ],
+    "min_years": 3,
+    "description": "Эксперименты, когортный анализ и построение витрин данных.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V013"
+  },
+  {
+    "id": "V014",
+    "title": "Python-разработчик",
+    "direction": "разработка",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL"
+    ],
+    "min_years": 2,
+    "description": "Разработка серверных компонентов продуктовой платформы.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V014"
+  },
+  {
+    "id": "V015",
+    "title": "Python-разработчик",
+    "direction": "разработка",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Docker"
+    ],
+    "min_years": 1,
+    "description": "Разработка HTTP API и контейнеризация сервисов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V015"
+  },
+  {
+    "id": "V016",
+    "title": "Backend Developer",
+    "direction": "разработка",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "min_years": 3,
+    "description": "Поддержка высоконагруженных сервисов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V016"
+  },
+  {
+    "id": "V017",
+    "title": "Frontend-разработчик",
+    "direction": "разработка",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "офис",
+    "required_skills": [
+      "JavaScript",
+      "React",
+      "CSS"
+    ],
+    "min_years": 1,
+    "description": "Разработка интерфейсов корпоративного портала.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V017"
+  },
+  {
+    "id": "V018",
+    "title": "Инженер QA",
+    "direction": "тестирование",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Postman",
+      "SQL",
+      "тест-кейсы"
+    ],
+    "min_years": 1,
+    "description": "Ручное тестирование API, регрессионные проверки.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V018"
+  },
+  {
+    "id": "V019",
+    "title": "QA Automation Engineer",
+    "direction": "тестирование",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Python",
+      "Pytest",
+      "Selenium"
+    ],
+    "min_years": 2,
+    "description": "Автоматизация регрессионных сценариев.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V019"
+  },
+  {
+    "id": "V020",
+    "title": "HR-специалист",
+    "direction": "управление персоналом",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "гибрид",
+    "required_skills": [
+      "подбор персонала",
+      "интервью",
+      "адаптация"
+    ],
+    "min_years": 1,
+    "description": "Подбор и адаптация сотрудников.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V020"
+  },
+  {
+    "id": "V021",
+    "title": "Рекрутер",
+    "direction": "управление персоналом",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "удаленно",
+    "required_skills": [
+      "подбор персонала",
+      "интервью",
+      "ATS"
+    ],
+    "min_years": 1,
+    "description": "Ведение воронки найма и коммуникация с кандидатами.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V021"
+  },
+  {
+    "id": "V022",
+    "title": "Менеджер по продажам",
+    "direction": "продажи",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "офис",
+    "required_skills": [
+      "B2B",
+      "CRM",
+      "переговоры"
+    ],
+    "min_years": 2,
+    "description": "Продажи корпоративных ИТ-решений.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V022"
+  },
+  {
+    "id": "V023",
+    "title": "Менеджер по продажам",
+    "direction": "продажи",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "B2B",
+      "CRM",
+      "презентации"
+    ],
+    "min_years": 1,
+    "description": "Развитие клиентской базы и проведение демонстраций.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V023"
+  },
+  {
+    "id": "V024",
+    "title": "Product Manager",
+    "direction": "управление продуктом",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "CustDev",
+      "Roadmap",
+      "аналитика"
+    ],
+    "min_years": 3,
+    "description": "Управление продуктовой стратегией и исследования клиентов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V024"
+  },
+  {
+    "id": "V025",
+    "title": "Продакт-менеджер",
+    "direction": "управление продуктом",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "CustDev",
+      "SQL",
+      "Roadmap"
+    ],
+    "min_years": 2,
+    "description": "Приоритизация бэклога и продуктовые эксперименты.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V025"
+  },
+  {
+    "id": "V026",
+    "title": "UX/UI дизайнер",
+    "direction": "дизайн",
+    "company": "Люмен Софт",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Figma",
+      "прототипирование",
+      "UX"
+    ],
+    "min_years": 1,
+    "description": "Проектирование интерфейсов и тестирование прототипов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V026"
+  },
+  {
+    "id": "V027",
+    "title": "Финансовый аналитик",
+    "direction": "финансы",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "офис",
+    "required_skills": [
+      "Excel",
+      "бюджетирование",
+      "финансовое моделирование"
+    ],
+    "min_years": 2,
+    "description": "Финансовое планирование и управленческая отчетность.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V027"
+  },
+  {
+    "id": "V028",
+    "title": "DevOps Engineer",
+    "direction": "инфраструктура",
+    "company": "Векторика",
+    "city": "Москва",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "Linux"
+    ],
+    "min_years": 3,
+    "description": "Автоматизация развертывания и мониторинг сервисов.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V028"
+  },
+  {
+    "id": "V029",
+    "title": "Менеджер проектов",
+    "direction": "управление проектами",
+    "company": "Альта Лаб",
+    "city": "Санкт-Петербург",
+    "work_format": "гибрид",
+    "required_skills": [
+      "Jira",
+      "Scrum",
+      "планирование"
+    ],
+    "min_years": 1,
+    "description": "Позиция закрыта по итогам подбора.",
+    "status": "closed",
+    "source": "fixture://checkpoint2/data/vacancies.json#V029"
+  },
+  {
+    "id": "V030",
+    "title": "Технический писатель",
+    "direction": "документация",
+    "company": "Орион Тех",
+    "city": "Казань",
+    "work_format": "удаленно",
+    "required_skills": [
+      "Markdown",
+      "REST API",
+      "документация"
+    ],
+    "min_years": 1,
+    "description": "Описание API и пользовательских инструкций.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V030"
+  },
+  {
+    "id": "V031",
+    "title": "Специалист по информационной безопасности",
+    "direction": "безопасность",
+    "company": "Фортис Диджитал",
+    "city": "Москва",
+    "work_format": "гибрид",
+    "required_skills": [
+      "SIEM",
+      "Linux",
+      "аудит"
+    ],
+    "min_years": 2,
+    "description": "Мониторинг событий безопасности и аудит.",
+    "status": "open",
+    "source": "fixture://checkpoint2/data/vacancies.json#V031"
+  }
+]
