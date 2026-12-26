@@ -1,0 +1,51 @@
+{
+  "usd_rub": 81.904,
+  "assumptions": {
+    "work_hours_per_day": 12,
+    "work_days_per_month": 22,
+    "amortization_months": 36,
+    "utilization_factor": 0.6,
+    "maintenance_rate_per_year": 0.05,
+    "median_task_tokens": {
+      "input": 768,
+      "output": 764
+    }
+  },
+  "servers": [
+    {
+      "name": "Сервер gpt-oss-20b: 1× RTX 4090 24GB",
+      "capex_rub": 285000,
+      "capex_breakdown_rub": {
+        "GPU RTX 4090 24GB (б/у, Avito)": 160000,
+        "Платформа: CPU, плата, 64GB RAM, NVMe": 80000,
+        "Блок питания 1600W": 30000,
+        "Корпус": 15000
+      },
+      "amortization_rub_per_month": 7917,
+      "maintenance_rub_per_month": 1188,
+      "colocation_rub_per_month": 9500,
+      "fixed_rub_per_month": 18604,
+      "variable_rub_per_task": 0.0,
+      "task_seconds_estimate": 5.3,
+      "capacity_tasks_per_month": 431839,
+      "capacity_notes": "конкурентность 4 × 264 раб.ч/мес, коэффициент утилизации 0.6"
+    },
+    {
+      "name": "Сервер gpt-oss-120b: 1× RTX PRO 6000 96GB",
+      "capex_rub": 2579990,
+      "capex_breakdown_rub": {
+        "GPU RTX PRO 6000 Blackwell 96GB": 2399990,
+        "Платформа: CPU, плата, 128GB RAM, NVMe": 120000,
+        "БП 2000W + корпус": 60000
+      },
+      "amortization_rub_per_month": 71666,
+      "maintenance_rub_per_month": 10750,
+      "colocation_rub_per_month": 14500,
+      "fixed_rub_per_month": 96916,
+      "variable_rub_per_task": 0.0,
+      "task_seconds_estimate": 7.9,
+      "capacity_tasks_per_month": 289510,
+      "capacity_notes": "конкурентность 4 × 264 раб.ч/мес, коэффициент утилизации 0.6"
+    }
+  ]
+}

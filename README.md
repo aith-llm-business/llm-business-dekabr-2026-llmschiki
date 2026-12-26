@@ -49,6 +49,18 @@ AI Career Navigator сокращает время от получения рез
 - `checkpoint2/evaluate.py` — воспроизводимый расчет метрик
 - `checkpoint2/results/` — результаты и пример контекста
 
+## Чекпоинт 3. Модель для пилота: стоимость, время, свой сервер
+
+Пайплайн чекпоинта 2 подключён к LLM через API-шлюз. Набор из 34 запросов прогнан через 6 моделей (включая open-source gpt-oss-20b/120b под Apache 2.0); по журналу из 204 запусков посчитаны время, токены и стоимость решённой задачи, open-source модель сравнена с запуском на собственном сервере, построен график зависимости месячных расходов от нагрузки.
+
+[Описание пайплайна, модели, критерии решённости, журнал, квантили, расчёты с источниками, график и вывод](checkpoint3/README.md) · [Журнал запусков](checkpoint3/report/runs.jsonl) · [Таблицы квантилей](checkpoint3/report/quantiles.md) · [График](checkpoint3/report/chart.svg)
+
+- `checkpoint3/pipeline.py` — прогон кейсов через модели с журналированием
+- `checkpoint3/analyze.py` — квантили и стоимость по журналу
+- `checkpoint3/server.py` — экономика собственного сервера
+- `checkpoint3/chart.py` — график «расходы vs нагрузка»
+- `checkpoint3/report/` — журнал, сводки, таблицы, график
+
 ## Локальный запуск
 
 Для чекпоинта 2 нужен Python 3.10 или новее (проверено на Python 3.12.16). Внешние зависимости, API-ключи и интернет не нужны. Из корня репозитория:
@@ -58,5 +70,16 @@ python -m checkpoint2.context --query checkpoint2/data/example_query.json
 python -m checkpoint2.evaluate --k 3 --output checkpoint2/results
 python -m unittest discover -s checkpoint2/tests -v
 ```
+
+Для чекпоинта 3 прогон с вызовами API требует ключ в локальном `.env`
+(`OPENAI_BASE_URL` и `OPENAI_API_KEY`; файл в `.gitignore`). Команды:
+
+```bash
+python -m checkpoint3.pipeline --workers 4 --out checkpoint3/report/runs.jsonl
+python -m checkpoint3.analyze && python -m checkpoint3.server && python -m checkpoint3.chart
+```
+
+Без ключа доступен пересчёт по уже сохранённому журналу:
+`python -m checkpoint3.analyze && python -m checkpoint3.server && python -m checkpoint3.chart`.
 
 В будущем, если проект будет использовать OpenRouter, для первой настройки скопируйте `.env.example` в `.env` командой `cp .env.example .env` и укажите ключ в переменной `OPENROUTER_API_KEY` в локальном `.env`. Для текущего компонента эта настройка не требуется.
