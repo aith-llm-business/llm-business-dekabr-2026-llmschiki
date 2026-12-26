@@ -1,0 +1,217 @@
+{
+  "usd_rub": 81.904,
+  "models": {
+    "claude-haiku-5-5": {
+      "runs": 34,
+      "solved": 33,
+      "failed": 1,
+      "fail_reasons": {
+        "unparsed_json": 1
+      },
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 6.34,
+          "0.9": 7.83,
+          "0.95": 8.13
+        },
+        "input_tokens": {
+          "0.5": 1025,
+          "0.9": 1517,
+          "0.95": 1617
+        },
+        "output_tokens": {
+          "0.5": 1237,
+          "0.9": 1674,
+          "0.95": 1754
+        },
+        "total_tokens": {
+          "0.5": 2263,
+          "0.9": 3204,
+          "0.95": 3365
+        }
+      },
+      "sum_input_tokens": 38668,
+      "sum_output_tokens": 39605,
+      "sum_reasoning_tokens": 0,
+      "total_cost_rub": 1.9386,
+      "cost_per_solved_rub": 0.055533
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "runs": 34,
+      "solved": 34,
+      "failed": 0,
+      "fail_reasons": {},
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 3.63,
+          "0.9": 7.18,
+          "0.95": 8.73
+        },
+        "input_tokens": {
+          "0.5": 786,
+          "0.9": 1150,
+          "0.95": 1239
+        },
+        "output_tokens": {
+          "0.5": 847,
+          "0.9": 1236,
+          "0.95": 1498
+        },
+        "total_tokens": {
+          "0.5": 1734,
+          "0.9": 2374,
+          "0.95": 2546
+        }
+      },
+      "sum_input_tokens": 29523,
+      "sum_output_tokens": 29712,
+      "sum_reasoning_tokens": 9861,
+      "total_cost_rub": 1.1833,
+      "cost_per_solved_rub": 0.034802
+    },
+    "google/gemini-4-hydrogen": {
+      "runs": 34,
+      "solved": 29,
+      "failed": 5,
+      "fail_reasons": {
+        "unparsed_json": 5
+      },
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 8.6,
+          "0.9": 13.01,
+          "0.95": 13.96
+        },
+        "input_tokens": {
+          "0.5": 764,
+          "0.9": 1165,
+          "0.95": 1245
+        },
+        "output_tokens": {
+          "0.5": 1223,
+          "0.9": 2048,
+          "0.95": 2048
+        },
+        "total_tokens": {
+          "0.5": 2174,
+          "0.9": 3058,
+          "0.95": 3113
+        }
+      },
+      "sum_input_tokens": 29112,
+      "sum_output_tokens": 46218,
+      "sum_reasoning_tokens": 34658,
+      "total_cost_rub": 31.9674,
+      "cost_per_solved_rub": 0.864186
+    },
+    "gpt-6.1-terra": {
+      "runs": 34,
+      "solved": 34,
+      "failed": 0,
+      "fail_reasons": {},
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 4.63,
+          "0.9": 7.18,
+          "0.95": 7.54
+        },
+        "input_tokens": {
+          "0.5": 704,
+          "0.9": 1053,
+          "0.95": 1127
+        },
+        "output_tokens": {
+          "0.5": 249,
+          "0.9": 417,
+          "0.95": 469
+        },
+        "total_tokens": {
+          "0.5": 954,
+          "0.9": 1466,
+          "0.95": 1596
+        }
+      },
+      "sum_input_tokens": 26601,
+      "sum_output_tokens": 9399,
+      "sum_reasoning_tokens": 195,
+      "total_cost_rub": 6.0278,
+      "cost_per_solved_rub": 0.177288
+    },
+    "openai/gpt-oss-120b": {
+      "runs": 34,
+      "solved": 34,
+      "failed": 0,
+      "fail_reasons": {},
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 3.59,
+          "0.9": 5.77,
+          "0.95": 6.94
+        },
+        "input_tokens": {
+          "0.5": 767,
+          "0.9": 1117,
+          "0.95": 1192
+        },
+        "output_tokens": {
+          "0.5": 773,
+          "0.9": 1297,
+          "0.95": 1381
+        },
+        "total_tokens": {
+          "0.5": 1530,
+          "0.9": 2300,
+          "0.95": 2466
+        }
+      },
+      "sum_input_tokens": 28800,
+      "sum_output_tokens": 26840,
+      "sum_reasoning_tokens": 15734,
+      "total_cost_rub": 1.1506,
+      "cost_per_solved_rub": 0.033841
+    },
+    "openai/gpt-oss-20b": {
+      "runs": 34,
+      "solved": 29,
+      "failed": 5,
+      "fail_reasons": {
+        "unparsed_json": 3,
+        "no_cover_letter": 1,
+        "no_vacancies": 1
+      },
+      "runs_with_retries": 0,
+      "quantiles": {
+        "duration_s": {
+          "0.5": 3.29,
+          "0.9": 5.39,
+          "0.95": 5.64
+        },
+        "input_tokens": {
+          "0.5": 768,
+          "0.9": 1117,
+          "0.95": 1191
+        },
+        "output_tokens": {
+          "0.5": 764,
+          "0.9": 1129,
+          "0.95": 1315
+        },
+        "total_tokens": {
+          "0.5": 1562,
+          "0.9": 2247,
+          "0.95": 2308
+        }
+      },
+      "sum_input_tokens": 28774,
+      "sum_output_tokens": 25633,
+      "sum_reasoning_tokens": 15513,
+      "total_cost_rub": 0.5324,
+      "cost_per_solved_rub": 0.01524
+    }
+  }
+}
